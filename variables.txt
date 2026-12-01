@@ -1,0 +1,53 @@
+=== LOGIN MODULE ===
+username As String ' String: Usernames contain letters, numbers, or symbols and are not used in math.
+password As String ' String: Passwords mix characters/symbols and are never used in arithmetic.
+loginAttempts As Integer ' Integer: Tracks a small whole-number count of failed login attempts.
+isAuthenticated As Boolean ' Boolean: Holds only two states (True/False) to indicate login success.
+
+=== COMPANY MODULE ===
+companyId As Integer ' Integer: Whole-number identifier for each fleet company record.
+companyName As String ' String: Company names contain text characters and spaces.
+companyPhone As String ' String: Phone numbers may start with 0 or include '+' and are not used for math.
+companyEmail As String ' String: Email addresses are text strings containing '@' and domain names.
+
+=== VEHICLE MODULE ===
+vehicleId As Integer ' Integer: Whole-number ID for each vehicle.
+registrationNumber As String ' String: License plates mix letters, numbers, hyphens, or spaces.
+makeModel As String ' String: Vehicle make and model are descriptive text.
+yearOfManufacture As Integer ' Integer: Four-digit whole year value.
+odometerReading As Double ' Double: Mileage/distance can include decimal values.
+
+=== INSURANCE & COMPLIANCE MODULE ===
+insuranceId As Integer ' Integer: Whole-number identifier for each insurance record.
+insuranceLevel As String ' String: Stores coverage tier names such as Comprehensive, Third-Party Only, or Third-Party Fire & Theft.
+policyNumber As String ' String: Policy codes contain letters, dashes, or numbers and must not be altered as numbers.
+insurerName As String ' String: Name of the insurance provider in text.
+premiumAmount As Decimal ' Decimal: Exact decimal type suited for currency/premium amounts without rounding drift.
+expiryDate As Date ' Date: Stores policy renewal/expiry dates natively for date comparisons.
+isInsured As Boolean ' Boolean: Tracks whether active insurance cover is currently valid (True/False).
+
+=== DRIVER MODULE ===
+driverId As Integer ' Integer: Whole-number identifier for each driver.
+driverName As String ' String: Driver full name as text.
+licenseNumber As String ' String: Driver license IDs contain letters and digits.
+driverPhone As String ' String: Preserves leading zeros and '+' country codes without numeric truncation.
+isAvailable As Boolean ' Boolean: Indicates whether the driver is available for dispatch (True/False).
+
+=== TRIP MODULE ===
+tripId As Integer ' Integer: Whole-number identifier for each trip.
+originLocation As String ' String: Starting point name/address as text.
+destinationLocation As String ' String: Destination name/address as text.
+tripDate As Date ' Date: Stores the scheduled or actual trip date.
+distanceKm As Double ' Double: Trip distance can have decimal kilometers.
+
+=== FUEL USE MODULE ===
+fuelLogId As Integer ' Integer: Whole-number identifier for each fuel entry.
+litersAdded As Double ' Double: Fuel volume is measured in fractional liters.
+fuelCost As Decimal ' Decimal: Exact decimal type for monetary fuel expenditure.
+fuelDate As Date ' Date: Records when refueling occurred.
+
+=== SERVICING MODULE ===
+serviceId As Integer ' Integer: Whole-number identifier for each maintenance/servicing record.
+serviceType As String ' String: Describes maintenance work such as oil change, brake service, or inspection.
+serviceCost As Decimal ' Decimal: Exact decimal type for service billing amounts.
+nextServiceDate As Date ' Date: Stores upcoming scheduled maintenance date.
