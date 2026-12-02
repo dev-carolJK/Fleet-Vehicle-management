@@ -22,100 +22,164 @@ Partial Class frmDashboard
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Button1 = New Button()
-        Button2 = New Button()
-        Button3 = New Button()
-        Button4 = New Button()
-        Button5 = New Button()
-        Button6 = New Button()
         Button7 = New Button()
+        pnlHeader = New Panel()
+        Label1 = New Label()
+        lblName = New Label()
+        Me.btnCompanies = New Button()
+        btnVehicles = New Button()
+        btnDrivers = New Button()
+        btnTrips = New Button()
+        Me.btnFuelUsage = New Button()
+        Me.btnServicing = New Button()
+        Me.btnInsurance = New Button()
+        pnlHeader.SuspendLayout()
         SuspendLayout()
-        ' 
-        ' Button1
-        ' 
-        Button1.Location = New Point(12, 12)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(75, 23)
-        Button1.TabIndex = 0
-        Button1.Text = "Companies"
-        Button1.UseVisualStyleBackColor = True
-        ' 
-        ' Button2
-        ' 
-        Button2.Location = New Point(172, 12)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(75, 23)
-        Button2.TabIndex = 1
-        Button2.Text = "Vehicles & Insurance"
-        Button2.UseVisualStyleBackColor = True
-        ' 
-        ' Button3
-        ' 
-        Button3.Location = New Point(357, 12)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(75, 23)
-        Button3.TabIndex = 2
-        Button3.Text = "Drivers"
-        Button3.UseVisualStyleBackColor = True
-        ' 
-        ' Button4
-        ' 
-        Button4.Location = New Point(531, 12)
-        Button4.Name = "Button4"
-        Button4.Size = New Size(75, 23)
-        Button4.TabIndex = 3
-        Button4.Text = "Trips"
-        Button4.UseVisualStyleBackColor = True
-        ' 
-        ' Button5
-        ' 
-        Button5.Location = New Point(704, 12)
-        Button5.Name = "Button5"
-        Button5.Size = New Size(75, 23)
-        Button5.TabIndex = 4
-        Button5.Text = "Fuel Use"
-        Button5.UseVisualStyleBackColor = True
-        ' 
-        ' Button6
-        ' 
-        Button6.Location = New Point(24, 159)
-        Button6.Name = "Button6"
-        Button6.Size = New Size(75, 23)
-        Button6.TabIndex = 5
-        Button6.Text = "Servicing"
-        Button6.UseVisualStyleBackColor = True
         ' 
         ' Button7
         ' 
-        Button7.Location = New Point(681, 316)
+        Button7.Location = New Point(681, 358)
+        Button7.Margin = New Padding(3, 4, 3, 4)
         Button7.Name = "Button7"
-        Button7.Size = New Size(75, 23)
+        Button7.Size = New Size(75, 26)
         Button7.TabIndex = 6
         Button7.Text = "Logout"
         Button7.UseVisualStyleBackColor = True
         ' 
+        ' pnlHeader
+        ' 
+        pnlHeader.BackColor = Color.DarkBlue
+        pnlHeader.Controls.Add(Me.btnInsurance)
+        pnlHeader.Controls.Add(Me.btnServicing)
+        pnlHeader.Controls.Add(Me.btnFuelUsage)
+        pnlHeader.Controls.Add(btnTrips)
+        pnlHeader.Controls.Add(btnDrivers)
+        pnlHeader.Controls.Add(btnVehicles)
+        pnlHeader.Controls.Add(Me.btnCompanies)
+        pnlHeader.Controls.Add(lblName)
+        pnlHeader.Controls.Add(Label1)
+        pnlHeader.Location = New Point(-4, 12)
+        pnlHeader.Name = "pnlHeader"
+        pnlHeader.Size = New Size(480, 323)
+        pnlHeader.TabIndex = 7
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Font = New Font("Segoe UI", 16F)
+        Label1.Location = New Point(54, 13)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(362, 30)
+        Label1.TabIndex = 0
+        Label1.Text = "FLEET AND VEHICLE MANAGEMENT"
+        ' 
+        ' lblName
+        ' 
+        lblName.AutoSize = True
+        lblName.ForeColor = Color.White
+        lblName.Location = New Point(16, 55)
+        lblName.Name = "lblName"
+        lblName.Size = New Size(49, 19)
+        lblName.TabIndex = 8
+        lblName.Text = "MENU"
+        ' 
+        ' btnCompanies
+        ' 
+        Me.btnCompanies.Font = New Font("Segoe UI", 8F)
+        Me.btnCompanies.Location = New Point(16, 77)
+        Me.btnCompanies.Name = "btnCompanies"
+        Me.btnCompanies.Size = New Size(75, 23)
+        Me.btnCompanies.TabIndex = 9
+        Me.btnCompanies.Text = "Companies"
+        Me.btnCompanies.UseVisualStyleBackColor = True
+        ' 
+        ' btnVehicles
+        ' 
+        btnVehicles.Font = New Font("Segoe UI", 8F)
+        btnVehicles.Location = New Point(16, 106)
+        btnVehicles.Name = "btnVehicles"
+        btnVehicles.Size = New Size(75, 23)
+        btnVehicles.TabIndex = 10
+        btnVehicles.Text = "Vehicles"
+        btnVehicles.UseVisualStyleBackColor = True
+        ' 
+        ' btnDrivers
+        ' 
+        btnDrivers.Font = New Font("Segoe UI", 8F)
+        btnDrivers.Location = New Point(16, 135)
+        btnDrivers.Name = "btnDrivers"
+        btnDrivers.Size = New Size(75, 23)
+        btnDrivers.TabIndex = 11
+        btnDrivers.Text = "Drivers"
+        btnDrivers.UseVisualStyleBackColor = True
+        ' 
+        ' btnTrips
+        ' 
+        btnTrips.Font = New Font("Segoe UI", 8F)
+        btnTrips.Location = New Point(16, 164)
+        btnTrips.Name = "btnTrips"
+        btnTrips.Size = New Size(75, 25)
+        btnTrips.TabIndex = 12
+        btnTrips.Text = "Trips"
+        btnTrips.UseVisualStyleBackColor = True
+        ' 
+        ' btnFuelUsage
+        ' 
+        Me.btnFuelUsage.Font = New Font("Segoe UI", 8F)
+        Me.btnFuelUsage.Location = New Point(16, 195)
+        Me.btnFuelUsage.Name = "btnFuelUsage"
+        Me.btnFuelUsage.Size = New Size(75, 23)
+        Me.btnFuelUsage.TabIndex = 13
+        Me.btnFuelUsage.Text = "Fuel Usage"
+        Me.btnFuelUsage.UseVisualStyleBackColor = True
+        ' 
+        ' btnServicing
+        ' 
+        Me.btnServicing.Font = New Font("Segoe UI", 8F)
+        Me.btnServicing.Location = New Point(16, 224)
+        Me.btnServicing.Name = "btnServicing"
+        Me.btnServicing.Size = New Size(75, 23)
+        Me.btnServicing.TabIndex = 14
+        Me.btnServicing.Text = "Servicing"
+        Me.btnServicing.UseVisualStyleBackColor = True
+        ' 
+        ' btnInsurance
+        ' 
+        Me.btnInsurance.Font = New Font("Segoe UI", 8F)
+        Me.btnInsurance.Location = New Point(16, 253)
+        Me.btnInsurance.Name = "btnInsurance"
+        Me.btnInsurance.Size = New Size(75, 23)
+        Me.btnInsurance.TabIndex = 15
+        Me.btnInsurance.Text = "Insurance"
+        Me.btnInsurance.UseVisualStyleBackColor = True
+        ' 
         ' frmDashboard
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7F, 17F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        BackColor = Color.White
+        ClientSize = New Size(799, 424)
+        Controls.Add(pnlHeader)
         Controls.Add(Button7)
-        Controls.Add(Button6)
-        Controls.Add(Button5)
-        Controls.Add(Button4)
-        Controls.Add(Button3)
-        Controls.Add(Button2)
-        Controls.Add(Button1)
+        Font = New Font("Segoe UI", 10F)
+        Margin = New Padding(3, 4, 3, 4)
         Name = "frmDashboard"
-        Text = "frmDashboard"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "Fleet&Vehicle Management"
+        WindowState = FormWindowState.Maximized
+        pnlHeader.ResumeLayout(False)
+        pnlHeader.PerformLayout()
         ResumeLayout(False)
     End Sub
-
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents Button4 As Button
-    Friend WithEvents Button5 As Button
-    Friend WithEvents Button6 As Button
     Friend WithEvents Button7 As Button
+    Friend WithEvents pnlHeader As Panel
+    Friend WithEvents lblName As Label
+    Friend WithEvents Label1 As Label
+    Friend WithEvents btnVehicles As Button
+    Friend WithEvents Button1 As Button
+    Friend WithEvents Button8 As Button
+    Friend WithEvents Button6 As Button
+    Friend WithEvents Button5 As Button
+    Friend WithEvents btnTrips As Button
+    Friend WithEvents btnDrivers As Button
 End Class
